@@ -2,6 +2,11 @@
 
 依《中藥學習題集》（全國中醫藥行業高等教育「十四五」規劃教材配套用書，第十一版，鍾贛生主編，中國中醫藥出版社有限公司，2022 年 9 月，ISBN 9787513276320）製作的離線中藥學答題、錯題複習與模考網站。
 
+## 公開網址
+
+- 網站：<https://hongjingwei0926.github.io/zhongyao-quiz/>
+- 原始碼：<https://github.com/hongjingwei0926/zhongyao-quiz>
+
 ## 開啟方式
 
 - 直接雙擊 `index.html` 即可使用，所有題庫與功能都在本機，無須上網。
